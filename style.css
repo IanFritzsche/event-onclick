@@ -70,7 +70,7 @@ p{
     color: rgb(0, 0, 0);
 }
 
-#like-button1{
+.like-button{
     height: 30px;
     width: 100px;
     cursor: pointer;
