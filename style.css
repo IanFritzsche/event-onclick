@@ -1,0 +1,127 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+.top-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(187, 187, 187);
+    height: 150px;
+    width: 1800px;
+    margin-left: 35px;
+}
+
+.titl {
+    margin-left: 30px;
+    font-size: 4rem;
+}
+
+#session-button {
+    margin-right: 30px;
+    font-size: 1.5rem;
+    background-color: rgb(58, 131, 150);
+    color: white;
+    width: 125px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.search-tab{
+    font-size: 1.5rem;
+    background-color: rgb(255, 255, 255);
+    color: rgb(155, 155, 155);
+    height: 30px;
+    width: 1000px;
+    border: 2px rgb(77, 77, 77);
+    border-style: solid;
+    display: flex;
+    align-items: center;
+}
+
+.text-block1{
+    height: auto;
+    width: 1200px;
+    display: flex;
+    flex-direction: column;
+    border: 2px black;
+    border-style: solid;
+    margin: 35px;
+}
+
+.titl-box{
+    font-size: 2rem;
+    margin: 20px 0 20px 8px;
+}
+
+.substantive{
+    font-style: italic;
+    font-size: larger;
+}
+
+p{
+    margin: 0 5px 20px 8px;
+    font-size: large;
+    color: rgb(0, 0, 0);
+}
+
+#like-button1{
+    height: 30px;
+    width: 100px;
+    cursor: pointer;
+    margin: 0 5px 5px 8px;
+    background-color: rgb(177, 177, 80);
+    font-size: large;
+}
+
+#like-button2{
+    height: 30px;
+    width: 100px;
+    cursor: pointer;
+    margin: 0 5px 5px 8px;
+    background-color: rgb(177, 177, 80);
+    font-size: large;
+}
+
+
+.petlopedia-box{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 40px;
+    top: 185px;
+    height: 100px;
+    width: 580px;
+    border: 2px black;
+    border-style: solid;
+    gap: 10px;
+}
+
+.definition-titl{
+    margin: 10px;
+    color: rgb(75, 75, 75);
+    font-size: 1.5rem;
+}
+
+#definition-button{
+    width: 300px;
+    height: 35px;
+    font-size: x-large;
+    font-style: Arial, sans-serif;
+    background-color: rgb(0, 255, 0);
+    color: white;
+    margin-left: 10px;
+    cursor: pointer;
+}
+#cont1{
+    display: inline;
+}
+
+#cont2{
+    display: inline;
+}
